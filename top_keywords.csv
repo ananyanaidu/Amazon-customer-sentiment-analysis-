@@ -1,0 +1,61 @@
+sentiment,rank,keyword,score
+Positive,1,great,4.4806
+Positive,2,quickly,3.7202
+Positive,3,love,3.5587
+Positive,4,excellent,3.5505
+Positive,5,best,3.5479
+Positive,6,fast,3.2251
+Positive,7,amazing,3.1381
+Positive,8,everything,2.8821
+Positive,9,always,2.5667
+Positive,10,easy,2.5423
+Positive,11,awesome,2.54
+Positive,12,brilliant,2.399
+Positive,13,perfect,2.3438
+Positive,14,never problem,2.3322
+Positive,15,quick,2.2616
+Positive,16,exactly,2.1607
+Positive,17,helpful,2.085
+Positive,18,pleased,1.8949
+Positive,19,good,1.84
+Positive,20,refunded,1.7939
+Neutral,1,however,4.4945
+Neutral,2,amazon amazon,3.3185
+Neutral,3,okay,3.227
+Neutral,4,end,3.0795
+Neutral,5,decent,2.5835
+Neutral,6,search,2.3216
+Neutral,7,thank,2.3208
+Neutral,8,could better,2.2666
+Neutral,9,kind,2.1465
+Neutral,10,letting,2.1274
+Neutral,11,slow,2.1114
+Neutral,12,customer care,2.0865
+Neutral,13,like,2.0375
+Neutral,14,pretty,2.0203
+Neutral,15,good,2.0039
+Neutral,16,device,1.9868
+Neutral,17,generally,1.9839
+Neutral,18,declined,1.8954
+Neutral,19,amazon top,1.8857
+Neutral,20,normally,1.8456
+Negative,1,worst,3.4746
+Negative,2,poor,2.7846
+Negative,3,horrible,2.6979
+Negative,4,joke,2.558
+Negative,5,account,2.5311
+Negative,6,useless,2.5002
+Negative,7,cancel,2.2693
+Negative,8,worse,2.2319
+Negative,9,disgusting,2.215
+Negative,10,told,2.1288
+Negative,11,refund,2.1104
+Negative,12,lie,2.0693
+Negative,13,wont,1.8944
+Negative,14,zero,1.8896
+Negative,15,another,1.8473
+Negative,16,money,1.8344
+Negative,17,gone,1.8324
+Negative,18,refused,1.8107
+Negative,19,rude,1.8072
+Negative,20,crap,1.7829
