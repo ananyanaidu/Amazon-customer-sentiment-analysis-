@@ -40,27 +40,6 @@ The analysis reveals a critical finding: 74.67% of reviews are Negative, with an
 
 ---
 
-## Project Structure
-
-```
-amazon-sentiment-analysis/
-|
-|-- Amazon_Reviews.csv          # Raw dataset (21,214 rows)
-|-- df_final_clean.csv          # Cleaned main dataset
-|-- monthly_sentiment.csv       # Monthly sentiment aggregation
-|-- country_sentiment.csv       # Country-level sentiment breakdown
-|-- top_keywords.csv            # Top 20 keywords per sentiment class
-|
-|-- amazon_sentiment.ipynb      # Full Jupyter notebook (6 phases)
-|
-|-- dashboard/
-    |-- amazon_dashboard.pbix   # Power BI file
-    |-- page1_overview.jpg      # Dashboard screenshot
-    |-- page2_deepdive.jpg      # Dashboard screenshot
-```
-
----
-
 ## Tech Stack
 
 | Tool | Purpose |
@@ -75,49 +54,5 @@ amazon-sentiment-analysis/
 
 ---
 
-## How to Run
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/yourusername/amazon-sentiment-analysis.git
-cd amazon-sentiment-analysis
-```
-
-2. Install dependencies
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn nltk wordcloud
-```
-
-3. Run the notebook
-
-Open amazon_sentiment.ipynb in Google Colab or Jupyter and run all cells top to bottom.
-
-4. View the dashboard
-
-Open dashboard/amazon_dashboard.pbix in Power BI Desktop.
-
----
-
-## Notebook Phases
-
-| Phase | Description |
-|---|---|
-| 1 - Setup | Library imports, dataset loading |
-| 2 - Cleaning | Rating extraction, sentiment labeling, text preprocessing |
-| 3 - EDA | Sentiment distribution, rating chart, country analysis, WordClouds |
-| 4 - Modelling | TF-IDF vectorization, Logistic Regression vs. Naive Bayes |
-| 5 - Evaluation | Classification report, confusion matrix, top feature coefficients |
-| 6 - Export | 4 CSV files ready for Power BI ingestion |
-
----
-
-## Model Performance
-
-Both models were trained on an 80/20 stratified split with TF-IDF (10,000 features, bigrams).
-
-| Model | Accuracy | Notes |
-|---|---|---|
 | Logistic Regression | ~87% | Best overall, class_weight='balanced' |
 | Multinomial Naive Bayes | ~82% | Fast, good baseline |
